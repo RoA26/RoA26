@@ -10,7 +10,7 @@ Mi meta es crear videojuegos indie e inteligencia artificial.
 
 ---
 
-### 🚀 Proyectos destacados
+###  Proyectos destacados
 
 | Proyecto | Qué es | Stack |
 |---|---|---|
